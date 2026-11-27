@@ -1,3 +1,36 @@
+.searchArea {
+  display: grid;
+  gap: 0.7rem;
+  margin-bottom: 0.9rem;
+}
+
+.clearButton {
+  width: fit-content;
+  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-ink);
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.clearButton:hover {
+  transform: translateY(-1px);
+}
+
+.counter {
+  margin-bottom: 0.9rem;
+  color: var(--color-gray);
+  font-weight: 700;
+}
+
+.empty {
+  margin-bottom: 0.9rem;
+  color: var(--color-gray);
+  font-weight: 700;
+}
+
 .list {
   display: grid;
   gap: 0.7rem;
